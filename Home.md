@@ -8,7 +8,8 @@ Adventour is an open-source project; we welcome you to explore its codebase and 
                              [Live Demo](https://iamit010.github.io/adventour-tourism-website/)
 
 ## Screenshot
-![https://github.com/iamit010/adventour-tourism-website/blob/master/Adventour.png](Screenshot)
+![Adventour](https://github.com/Deelipkumaryadagiri/ADVENTOUR-WEBSITE/assets/174264311/9697e29a-9c2f-4560-bcd7-ab87d2fd2fa9)
+
 
 ### Tools Required
 All you need is a text editor of your preference. No complex installations or software configurations are necessary.
