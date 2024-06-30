@@ -5,7 +5,7 @@ Adventour is an open-source project; we welcome you to explore its codebase and 
 
 -Unzip and Explore: Download the provided .zip file, extract the contents, and open index.html in the web browser of choice to experience Adventour firsthand. -Live Demo: Alternatively, get a glimpse of Adventour in action by visiting our live demo at my [Github Repository](https://github.com/iamit010/Adventour-tourism-website)
 
-                             [Live Demo](https://iamit010.github.io/adventour-tourism-website/)
+                             [Livedemo](https://iamit010.github.io/adventour-tourism-website/)
 
 ## Screenshot
 ![Adventour](https://github.com/Deelipkumaryadagiri/ADVENTOUR-WEBSITE/assets/174264311/9697e29a-9c2f-4560-bcd7-ab87d2fd2fa9)
